@@ -2,7 +2,7 @@
 
 A skeleton for building TETR.IO bots. It handles login, rooms, timing and key presses, so you only write the strategy. That is, given the current game state, where should this piece go?
 
-Built on [Triangle.js](https://triangle.haelp.dev) (`@haelp/teto`).
+Built on [Triangle.js](https://github.com/halp1/triangle) (`@haelp/teto`).
 
 > **Use an official TETR.IO bot account.** Running a bot on your regular account WILL result in you being banned.
 
